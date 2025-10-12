@@ -7,8 +7,10 @@
 />
 </p>
 
-<h1 align="center">Hi, I'm Md. Bourhan Hossan!</h1>
-<h3 align="center">A passionate Data Enthusiast from Bangladesh</h3>
+<div align="center">
+  <h1 style="color:black; font-size: 50px;"><b>Hi, I'm Md. Bourhan Hossan!</b></h1>
+  <h3 align="center">A passionate Data Enthusiast.</h3>
+</div>
 
 ---
 
