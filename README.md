@@ -29,6 +29,10 @@
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&style=for-the-badge)](https://www.facebook.com/mdbourhan.hossan)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&style=for-the-badge)](https://wa.me/8801740043234)
 [![X](https://img.shields.io/badge/X-000000?logo=twitter&style=for-the-badge)](https://twitter.com/md_bourhan1)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&style=for-the-badge)](https://www.kaggle.com/mdbourhanhossain)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&style=for-the-badge)](https://discordapp.com/users/1361734427889107144)
+[![LeetCode](https://img.shields.io/badge/LeetCode-F89F1B?logo=leetcode&style=for-the-badge)](https://leetcode.com/md_bourhan)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?logo=researchgate&style=for-the-badge)](https://www.researchgate.net/profile/Md-Bourhan-Hossan?ev=hdr_xprf)
 
 ---
 
