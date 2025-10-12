@@ -57,7 +57,7 @@
     </td>
     <td align="center">
       <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.icons8.com/fluency/48/000000/mysql-logo.png" alt="MySQL"/><br>SQL
+        <img src="https://img.icons8.com/color/48/000000/sql.png" alt="MySQL"/><br>SQL
       </a>
     </td>
     <td align="center">
