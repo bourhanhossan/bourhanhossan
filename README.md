@@ -109,14 +109,6 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bourhan2&show_icons=true&theme=dark" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=bourhan2&theme=dark" />
-</p>
-
-
-
 <div align="center">
   <a href="https://github.com/bourhan2">
     <img align="center" width="430" src="https://github-readme-stats.vercel.app/api?username=bourhan2&show_icons=true&theme=transparent&title_color=61dafb&border_radius=10&rank_icon=github" alt="Bourhan's GitHub Stats" />
