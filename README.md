@@ -124,6 +124,8 @@
   <a href="https://github.com/bourhan2">
     <img align="center" width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bourhan2&layout=compact&theme=transparent&border_radius=10" alt="Top Languages" />
   </a>
+  <br />
+  <img src="https://streak-stats.demolab.com?user=bourhan2&theme=dark" />
 </div>
 
 
