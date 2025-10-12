@@ -67,7 +67,7 @@
     </td>
     <td align="center">
       <a href="https://www.r-project.org/" target="_blank" rel="noopener noreferrer">
-       <img src="https://img.shields.io/badge/SPSS-0033A0?style=for-the-badge" /><br>SPSS
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spss/spss-original.svg" /><br>SPSS
       </a>
     </td>
   </tr>
