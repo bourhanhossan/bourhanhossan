@@ -2,7 +2,7 @@
 <!-- HEADER BANNER -->
 <p align="center">
   <img 
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=25&pause=1000&color=7CF7DE&width=500&height=65&lines=Hi%2C+I'm+Bourhan+Hossan;Statistics+%26+Data+Science+Student;Learning+Data+Science+Every+Day;Building+Data-Driven+Solutions;Thanks+for+Visiting!+)](https://git.io/typing-svg)
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=25&pause=1000&color=7CF7DE&width=500&height=65&lines=Hi%2C+I'm+Bourhan+Hossan;Statistics+%26+Data+Science+Student;Learning+Data+Science+Every+Day;Building+Data-Driven+Solutions;Thanks+for+Visiting!+" alt="Typing SVG" /></a>
 />
 </p>
 
