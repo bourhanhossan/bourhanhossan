@@ -1,19 +1,22 @@
 <!-- HEADER BANNER -->
 <!-- HEADER BANNER -->
 <p align="center">
-  <img 
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=25&pause=1000&color=7CF7DE&width=500&height=65&lines=Hi%2C+I'm+Bourhan+Hossan;Statistics+%26+Data+Science+Student;Learning+Data+Science+Every+Day;Building+Data-Driven+Solutions;Thanks+for+Visiting!+" alt="Typing SVG" /></a>
-/>
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=25&pause=1000&color=7CF7DE&center=true&vCenter=true&width=800&height=65&lines=Hi%2C+I'm+Bourhan+Hossan+%F0%9F%91%8B;Statistics+%26+Data+Science+Student;Aspiring+Data+Scientist;Building+Data-Driven+Solutions;Turning+Data+into+Insights+%F0%9F%93%8A"
+      alt="Typing SVG"
+    />
+  </a>
 </p>
 
 <div align="center">
-  <h1 style="color:black; font-size: 50px;"><b>Hi, I'm Md. Bourhan Hossan!</b></h1>
+  <h1 style="color:black; font-size: 50px;"><b>Hi, I'm Bourhan Hossan!</b></h1>
   <h3 align="center">A passionate Data Enthusiast.</h3>
 </div>
 
 ---
 
-## 🧑‍🎓 About Me
+## About Me
 
 - A passionate data enthusiast always eager to learn and analyze.
 - Studying at Pabna University of Science and Technology, Department of Statistics.
@@ -22,7 +25,7 @@
 
 ---
 
-## 📫 Connect with me
+## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/bourhanhossan)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&style=for-the-badge)](https://www.facebook.com/mdbourhan.hossan)
@@ -35,7 +38,7 @@
 
 ---
 
-## 🛠️ Languages & Tools
+## Languages & Tools
 
 <table>
   <tr>
@@ -74,7 +77,7 @@
 
 ---
 
-## 🧰 Toolbox
+## Toolbox
 
 | Category                 | Technologies                                                                 |
 |---------------------------|-------------------------------------------------------------------------------|
@@ -87,7 +90,7 @@
 
 ---
 
-## 📂 Projects
+## Projects
 
 <!-- 
 1. Project Title - Short description.
@@ -97,7 +100,7 @@
 
 ---
 
-## 🏅 Certificates
+## Certificates
 
 <!-- 
 - Course Name - Platform
@@ -106,7 +109,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <a href="https://github.com/bourhan2">
@@ -122,7 +125,7 @@
 
 ---
 
-## 👁️ Visitor Count
+## Visitor Count
 
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=bourhan2&label=Profile%20Views&countColor=%23ff8c00&style=for-the-badge)
 
