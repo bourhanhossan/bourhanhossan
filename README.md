@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=24&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Bourhan+Hossan;Statistics+%26+Data+Science+Undergraduate;Statistical+Modeling+%7C+Machine+Learning+%7C+Analytics;Turning+Complex+Data+into+Actionable+Insights" alt="Typing SVG" />
 </a>
 
-### Statistics Undergraduate @ PUST · Data Science & Analytics
+### Statistics & Data Science Undergraduate @ PUST · Machine Learning & Analytics
 
 <p>
   <a href="https://www.linkedin.com/in/bourhanhossan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -23,7 +23,7 @@
 
 ### About Me
 
-- **Education:** Undergraduate in the **Department of Statistics**, Pabna University of Science and Technology (PUST), Bangladesh — member of **[@pustdsc](https://github.com/pustdsc)**.
+- **Education:** Undergraduate in the **Department of Statistics and Data Science**, Pabna University of Science and Technology (PUST), Bangladesh — member of **[@pustdsc](https://github.com/pustdsc)**.
 - **Focus Areas:** Statistical Analysis, Multivariate Methods, Predictive Modeling, Time-Series Forecasting, and Business Intelligence.
 - **Currently Working On:** Spatio-temporal climate, public health, and disaster forecasting on **Kaggle** (*Territorial Convergence: Ahead of the Impact*).
 - **Open To:** Data Analytics / Data Science internships, research collaborations, and Kaggle competition teams.
