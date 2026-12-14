@@ -1,135 +1,73 @@
-<!-- HEADER BANNER -->
-<!-- HEADER BANNER -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=25&pause=1000&color=7CF7DE&center=true&vCenter=true&width=800&height=65&lines=Hi%2C+I'm+Bourhan+Hossan+%F0%9F%91%8B;Statistics+%26+Data+Science+Student;Aspiring+Data+Scientist;Building+Data-Driven+Solutions;Turning+Data+into+Insights+%F0%9F%93%8A"
-      alt="Typing SVG"
-    />
-  </a>
+<div align="center">
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=24&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Bourhan+Hossan;Statistics+%26+Data+Science+Undergraduate;Statistical+Modeling+%7C+Machine+Learning+%7C+Analytics;Turning+Complex+Data+into+Actionable+Insights" alt="Typing SVG" />
+</a>
+
+### Statistics Undergraduate @ PUST · Data Science & Analytics
+
+<p>
+  <a href="https://www.linkedin.com/in/bourhanhossan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/mdbourhanhossain"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://www.researchgate.net/profile/Md-Bourhan-Hossan"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+  <a href="https://leetcode.com/Gi6WIaHGaX"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://twitter.com/md_bourhan1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:bourhan.stat@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<div align="center">
-  <h1 style="color:black; font-size: 50px;"><b>Hi, I'm Bourhan Hossan!</b></h1>
-  <h3 align="center">A passionate Data Enthusiast.</h3>
+<img src="https://api.visitorbadge.io/api/visitors?path=bourhanhossan&label=Profile%20Views&countColor=%2338BDF8&style=flat-square" alt="Profile Views" />
+
 </div>
 
 ---
 
-## About Me
+### About Me
 
-- A passionate data enthusiast always eager to learn and analyze.
-- Studying at Pabna University of Science and Technology, Department of Statistics.
-- Skilled in Python, R, Power BI, SQL, Excel, SPSS.
-- Interested in transforming data into actionable insights.
-
----
-
-## Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/bourhanhossan)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&style=for-the-badge)](https://www.facebook.com/mdbourhan.hossan)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&style=for-the-badge)](https://wa.me/8801740043234)
-[![X](https://img.shields.io/badge/X-000000?logo=twitter&style=for-the-badge)](https://twitter.com/md_bourhan1)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&style=for-the-badge)](https://www.kaggle.com/mdbourhanhossain)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&style=for-the-badge)](https://discordapp.com/users/1361734427889107144)
-[![LeetCode](https://img.shields.io/badge/LeetCode-F89F1B?logo=leetcode&style=for-the-badge)](https://leetcode.com/Gi6WIaHGaX)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?logo=researchgate&style=for-the-badge)](https://www.researchgate.net/profile/Md-Bourhan-Hossan?ev=hdr_xprf)
+- **Education:** Undergraduate in the **Department of Statistics**, Pabna University of Science and Technology (PUST), Bangladesh — member of **[@pustdsc](https://github.com/pustdsc)**.
+- **Focus Areas:** Statistical Analysis, Multivariate Methods, Predictive Modeling, Time-Series Forecasting, and Business Intelligence.
+- **Currently Working On:** Spatio-temporal climate, public health, and disaster forecasting on **Kaggle** (*Territorial Convergence: Ahead of the Impact*).
+- **Open To:** Data Analytics / Data Science internships, research collaborations, and Kaggle competition teams.
 
 ---
 
-## Languages & Tools
+### Featured Projects
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python"/><br>Python
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.microsoft.com/microsoft-365/excel" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019.png" alt="Microsoft Excel"/><br>Excel
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://powerbi.microsoft.com/" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="Power BI"/><br>Power BI
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.icons8.com/color/48/000000/sql.png" alt="MySQL"/><br>SQL
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.r-project.org/" target="_blank" rel="noopener noreferrer">
-        <img src="https://www.r-project.org/Rlogo.png" alt="R" width="48"/><br>R
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.r-project.org/" target="_blank" rel="noopener noreferrer">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spss/spss-original.svg" /><br>SPSS
-      </a>
-    </td>
-  </tr>
-</table>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Multivariate Analysis in Python](https://github.com/bourhanhossan/multivariate_analysis)** | Practical implementations of PCA, Factor Analysis, Clustering, ICA, CCA, and LDA. | `Python` `Jupyter` `Scikit-learn` |
+| **[Bioinformatics Resources](https://github.com/bourhanhossan/bioinformatics)** | Organized coursework repository with lecture notes, past papers, and study guides. | `Statistics` `Bioinformatics` |
+| **[Python with Bourhan](https://github.com/bourhanhossan/Python_with_bourhan)** | Hands-on Python programming scripts and data analysis notebooks. | `Python` `Pandas` `NumPy` |
+| **Territorial Convergence (Kaggle)** *(Private · WIP)* | Multi-horizon forecasting of dengue, malaria, and hydrometeorological hazards across 1,121 Colombian municipalities. | `Python` `Time Series` `GBDT` |
 
 ---
 
-## Toolbox
+### Technical Stack
 
-| Category                 | Technologies                                                                 |
-|---------------------------|-------------------------------------------------------------------------------|
-| Language                  | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![R](https://img.shields.io/badge/-R-276DC3?logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white) |
-| Data Visualization        | ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/-Seaborn-4C8CBF?logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black) |
-| Data Handling             | ![Excel](https://img.shields.io/badge/-Excel-217346?logo=microsoft-excel&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white) |
-| Database                  | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white) ![AWS RDS](https://img.shields.io/badge/-AWS%20RDS-527FFF?logo=amazonrds&logoColor=white) |
-| Machine Learning / Deep Learning | ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white) |
-| Tools and Platforms        | ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white) ![Kaggle](https://img.shields.io/badge/-Kaggle-20BEFF?logo=kaggle&logoColor=white) |
-
----
-
-## Projects
-
-<!-- 
-1. Project Title - Short description.
-2. Project Title - Short description.
-3. Project Title - Short description.
--->
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Data & Statistics** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![SPSS](https://img.shields.io/badge/IBM%20SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white) |
+| **Machine Learning** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
+| **Visualization & BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white) |
+| **Databases & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![AWS RDS](https://img.shields.io/badge/AWS%20RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
 ---
 
-## Certificates
-
-<!-- 
-- Course Name - Platform
-- Course Name - Platform
--->
-
----
-
-## GitHub Stats
+### GitHub Activity
 
 <div align="center">
-  <a href="https://github.com/bourhan2">
-    <img align="center" width="430" src="https://github-readme-stats.vercel.app/api?username=bourhan2&show_icons=true&theme=transparent&title_color=61dafb&border_radius=10&rank_icon=github" alt="Bourhan's GitHub Stats" />
+  <a href="https://github.com/bourhanhossan">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=bourhanhossan&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&hide_border=false&border_radius=8" alt="Bourhan Hossan's GitHub Stats" />
   </a>
-  <a href="https://github.com/bourhan2">
-    <img align="center" width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bourhan2&layout=compact&theme=transparent&border_radius=10" alt="Top Languages" />
+  <a href="https://github.com/bourhanhossan">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bourhanhossan&layout=compact&theme=transparent&title_color=38BDF8&hide_border=false&border_radius=8" alt="Top Languages" />
   </a>
   <br />
-  <img src="https://streak-stats.demolab.com?user=bourhan2&theme=dark" />
+  <img src="https://streak-stats.demolab.com?user=bourhanhossan&theme=transparent&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&border_radius=8" alt="GitHub Streak" />
 </div>
 
-
 ---
 
-## Visitor Count
-
-![Visitors](https://api.visitorbadge.io/api/visitors?path=bourhan2&label=Profile%20Views&countColor=%23ff8c00&style=for-the-badge)
-
-
----
-
-*Thank you for visiting my profile! Feel free to connect with me and collaborate.*
+<p align="center">
+  <i>Thanks for visiting! Feel free to reach out for data science collaborations or opportunities.</i>
+</p>
